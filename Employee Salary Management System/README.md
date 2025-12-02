@@ -50,7 +50,7 @@ Using string & conditional functions:
 CONCAT() and IF()
 
 Performing practical data analysis with SQL
---------------------------------------------------------------------------\
+
 Example:
 1. Create Database and Table
 CREATE DATABASE Project_1;
